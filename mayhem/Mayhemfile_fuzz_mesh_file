@@ -1,0 +1,9 @@
+project: savantenvs/polyscope
+target: fuzz_mesh_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_mesh_file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mesh_file
+    libfuzzer: true
+    timeout: 10

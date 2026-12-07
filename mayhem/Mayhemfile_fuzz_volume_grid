@@ -1,0 +1,9 @@
+project: savantenvs/polyscope
+target: fuzz_volume_grid
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_volume_grid/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_volume_grid
+    libfuzzer: true
+    timeout: 10

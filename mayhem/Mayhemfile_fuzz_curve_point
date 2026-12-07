@@ -1,0 +1,9 @@
+project: savantenvs/polyscope
+target: fuzz_curve_point
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_curve_point/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_curve_point
+    libfuzzer: true
+    timeout: 10
